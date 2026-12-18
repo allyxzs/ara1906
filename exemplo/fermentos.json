@@ -1,0 +1,71 @@
+{
+  "reference_date": "2026-12-18",
+  "batches": [
+    {
+      "name": "Sauerkraut jar 1",
+      "type": "sauerkraut",
+      "started": "2026-11-27",
+      "vegetable_g": 1200,
+      "water_g": 0,
+      "salt_g": 24,
+      "temp_c": 19,
+      "ph": 3.8,
+      "tastings": [
+        {
+          "date": "2026-12-10",
+          "score": 7
+        },
+        {
+          "date": "2026-12-17",
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "name": "Dill pickles",
+      "type": "brine_pickles",
+      "started": "2026-12-08",
+      "vegetable_g": 800,
+      "water_g": 1000,
+      "target_salt_pct": 3.5,
+      "temp_c": 21,
+      "ph": 4.1,
+      "tastings": [
+        {
+          "date": "2026-12-16",
+          "score": 8
+        }
+      ]
+    },
+    {
+      "name": "Kimchi batch",
+      "type": "kimchi",
+      "started": "2026-12-14",
+      "vegetable_g": 1500,
+      "water_g": 200,
+      "salt_g": 42,
+      "temp_c": 18,
+      "tastings": []
+    },
+    {
+      "name": "Hot sauce mash",
+      "type": "hot_sauce",
+      "started": "2026-10-20",
+      "vegetable_g": 600,
+      "water_g": 100,
+      "salt_g": 21,
+      "temp_c": 22,
+      "ph": 3.6,
+      "tastings": [
+        {
+          "date": "2026-11-20",
+          "score": 9
+        },
+        {
+          "date": "2026-12-15",
+          "score": 9.5
+        }
+      ]
+    }
+  ]
+}
